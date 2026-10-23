@@ -1,0 +1,31 @@
+name: Feature / practice ticket
+description: A scoped development task for React interview preparation
+title: "[Feature] "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should change and why?
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance criteria
+      placeholder: "- [ ] Observable behavior..."
+    validations:
+      required: true
+  - type: textarea
+    id: edge-cases
+    attributes:
+      label: Edge cases and failure paths
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test expectations
+  - type: input
+    id: estimate
+    attributes:
+      label: Estimate (hours)
