@@ -297,3 +297,53 @@ My understanding:
 Honestly, I'd test this empirically across browsers rather than trust any documentation right now. The spec and implementations aren't fully aligned yet.
 
 If you find definitive answers, I'd be curious what you learn. This is genuinely murky territory."
+
+## Project-specific instructions
+
+### Purpose
+
+This project is for senior React and TypeScript interview preparation.
+The developer implements features; Codex provides guidance and reviews.
+
+### Collaboration
+
+- Do not implement complete features unless explicitly requested.
+- Explain the reasoning and trade-offs behind recommendations.
+- Review against the relevant GitHub issue and docs/challenge.md.
+- Distinguish challenge requirements from optional improvements.
+- Keep changes scoped to the current issue.
+
+### Implementation
+
+- Use React, TypeScript with strict checking, and Vite.
+- Prefer function components, composition and explicit types.
+- Avoid `any` unless there is a documented reason.
+- Keep financial calculations separate from rendering.
+- Use an explicit precision strategy for money calculations.
+- Derive calculated values rather than duplicating them in state.
+- Add dependencies only when their benefit justifies the complexity.
+
+### Challenge data and assets
+
+- Use src/data/data.json as the initial sample data.
+- Assets are located in public/assets.
+- Use August 2024 as the challenge month and 19 August 2024
+  as the reference date for recurring bills.
+- Keep premium Figma files outside Git.
+
+### Testing and checks
+
+- Use Vitest and React Testing Library.
+- Use describe + it, with explicit imports from vitest.
+- Test observable behavior and meaningful edge cases.
+- Follow the repository's ESLint and Prettier configuration.
+- For code changes, run the relevant checks:
+  format:check, lint, typecheck, test and build.
+- Report checks that could not be run; never claim they passed.
+
+### Code review
+
+- Prioritize bugs, regressions, accessibility and data consistency.
+- Include file locations, impact and suggested fixes.
+- Avoid speculative findings and personal style preferences.
+- Do not modify files when asked only for a review.
