@@ -1,0 +1,33 @@
+.layout {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.main {
+  flex: 1;
+  background-color: var(--color-gray-100);
+}
+
+.navigation,
+.main {
+  padding: 1rem;
+}
+
+@media (min-width: 48rem) {
+  /* Tablet: 768px+ */
+  .layout {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (min-width: 71.25rem) {
+  /* Desktop: 1140px+ */
+  .layout {
+    flex-direction: row;
+  }
+
+  .navigation {
+    width: 18.75rem;
+    height: 100%;
+  }
+}
