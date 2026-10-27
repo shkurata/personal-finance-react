@@ -1,0 +1,40 @@
+.layout {
+  display: flex;
+  flex-direction: column-reverse;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  background-color: var(--color-grey-100);
+  padding: 1rem;
+}
+
+.navigation {
+  background-color: var(--color-grey-900);
+  padding: 0.5rem;
+  padding-bottom: 0;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+@media (min-width: 48rem) {
+  /* Tablet: 768px+ */
+  .layout {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (min-width: 71.25rem) {
+  /* Desktop: 1140px+ */
+  .layout {
+    flex-direction: row;
+  }
+
+  .navigation {
+    width: 18.75rem;
+    height: 100vh;
+    padding: 1rem;
+    padding-left: 0;
+    border-radius: 0 1rem 1rem 0;
+  }
+}
