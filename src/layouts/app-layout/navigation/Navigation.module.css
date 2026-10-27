@@ -55,7 +55,7 @@
 @media (min-width: 48rem) {
   /* Tablet: 768px+ */
   .link-text {
-    display: block;
+    display: inline;
   }
 }
 
@@ -101,6 +101,6 @@
   }
 
   .link-text {
-    display: block;
+    display: inline;
   }
 }
