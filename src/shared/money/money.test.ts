@@ -8,8 +8,17 @@ describe('Money util', () => {
     });
 
     it('should round the values', () => {
-      expect(convertEurosToCents(10.005)).toEqual(1001);
+      expect(convertEurosToCents(10.05)).toEqual(1005);
     });
+
+    it.each([10.005, 1.005, 10.075, -10.005, -1.005, -10.075])(
+      'rejects %s because it has more than two decimal places',
+      (amount) => {
+        expect(() => convertEurosToCents(amount)).toThrow(
+          'Amount must have at most two decimal places',
+        );
+      },
+    );
 
     it.each([
       [0, 0],
