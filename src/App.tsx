@@ -1,10 +1,10 @@
-import { Routes, Route } from 'react-router'
-import { AppLayout } from './layouts/app-layout/AppLayout'
-import { OverviewPage } from './pages/OverviewPage'
-import { TransactionsPage } from './pages/TransactionsPage'
-import { BudgetsPage } from './pages/BudgetsPage'
-import { PotsPage } from './pages/PotsPage'
-import { RecurringBillsPage } from './pages/RecurringBillsPage'
+import { Routes, Route } from 'react-router';
+import { AppLayout } from './layouts/app-layout/AppLayout';
+import { OverviewPage } from './pages/OverviewPage';
+import { TransactionsPage } from './pages/TransactionsPage';
+import { BudgetsPage } from './pages/BudgetsPage';
+import { PotsPage } from './pages/PotsPage';
+import { RecurringBillsPage } from './pages/RecurringBillsPage';
 
 function App() {
   return (
@@ -17,7 +17,7 @@ function App() {
         <Route path="recurring-bills" element={<RecurringBillsPage />} />
       </Route>
     </Routes>
-  )
+  );
 }
 
-export default App
+export default App;
