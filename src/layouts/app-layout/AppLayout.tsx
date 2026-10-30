@@ -1,6 +1,6 @@
-import { Outlet } from 'react-router'
-import { Navigation } from './navigation/Navigation'
-import styles from './AppLayout.module.css'
+import { Outlet } from 'react-router';
+import { Navigation } from './navigation/Navigation';
+import styles from './AppLayout.module.css';
 
 export function AppLayout() {
   return (
@@ -12,5 +12,5 @@ export function AppLayout() {
         <Outlet />
       </main>
     </div>
-  )
+  );
 }

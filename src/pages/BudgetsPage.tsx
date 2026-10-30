@@ -3,5 +3,5 @@ export function BudgetsPage() {
     <>
       <h2>Budgets</h2>
     </>
-  )
+  );
 }

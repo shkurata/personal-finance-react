@@ -12,3 +12,8 @@ export interface Transaction extends BaseEntity {
 export interface TransactionRepository {
   getAll(): Promise<readonly Transaction[]>;
 }
+
+export type TransactionsState =
+  | { status: 'loading' }
+  | { status: 'error'; error: Error }
+  | { status: 'success'; transactions: readonly Transaction[] };
