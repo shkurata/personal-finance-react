@@ -3,5 +3,5 @@ export function RecurringBillsPage() {
     <>
       <h2>Recurring Bills</h2>
     </>
-  )
+  );
 }

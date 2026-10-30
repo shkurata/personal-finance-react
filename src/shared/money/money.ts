@@ -21,3 +21,18 @@ export const convertEurosToCents = (euros: number): number => {
 
   return cents;
 };
+
+export const formatAmount = (
+  amount: number,
+  alwaysDisplaySign = false,
+  currency = 'EUR',
+): string => {
+  const userLocale = navigator.language || 'nl-NL';
+
+  return new Intl.NumberFormat(userLocale, {
+    style: 'currency',
+    currency,
+    minimumFractionDigits: 2,
+    ...(alwaysDisplaySign && { signDisplay: 'exceptZero' }),
+  }).format(amount);
+};

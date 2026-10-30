@@ -3,5 +3,5 @@ export function PotsPage() {
     <>
       <h2>Pots</h2>
     </>
-  )
+  );
 }
