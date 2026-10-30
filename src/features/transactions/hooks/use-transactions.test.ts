@@ -15,7 +15,7 @@ vi.mock(import('../transaction-repository'), () => ({
 const transactions = [
   {
     id: 'transaction-1',
-    avatar: './assets/images/avatars/emma-richardson.jpg',
+    avatar: '/assets/images/avatars/emma-richardson.jpg',
     name: 'Emma Richardson',
     category: 'General',
     date: '2024-08-19T14:23:11Z',

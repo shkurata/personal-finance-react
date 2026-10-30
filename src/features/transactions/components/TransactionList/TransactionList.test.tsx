@@ -5,7 +5,7 @@ import { TransactionList } from './TransactionList';
 const transactions = [
   {
     id: 'transaction-1',
-    avatar: './assets/images/avatars/emma-richardson.jpg',
+    avatar: '/assets/images/avatars/emma-richardson.jpg',
     name: 'Emma Richardson',
     category: 'General',
     date: '2024-08-19T14:23:11Z',
@@ -15,7 +15,7 @@ const transactions = [
   },
   {
     id: 'transaction-2',
-    avatar: './assets/images/avatars/daniel-cutler.jpg',
+    avatar: '/assets/images/avatars/daniel-cutler.jpg',
     name: 'Daniel Cutler',
     category: 'General',
     date: '2024-08-20T14:23:11Z',
