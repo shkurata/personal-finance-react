@@ -71,7 +71,7 @@ describe('TransactionList component', () => {
 
   it('renders transactions correctly on success', () => {
     vi.spyOn(navigator, 'language', 'get').mockReturnValue('en-US');
-    vi.stubEnv('TZ', 'Europe/Amsterdam');
+    vi.stubEnv('TZ', 'Asia/Tokyo');
     useTransactions.mockReturnValue({
       status: 'success',
       transactions,

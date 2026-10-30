@@ -6,5 +6,6 @@ export const formatDate = (isoString: string): string => {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
+    timeZone: 'UTC',
   }).format(date);
 };
