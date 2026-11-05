@@ -1,7 +1,7 @@
 import { Routes, Route } from 'react-router';
 import { AppLayout } from './layouts/app-layout/AppLayout';
 import { OverviewPage } from './pages/OverviewPage';
-import { TransactionsPage } from './pages/TransactionsPage';
+import { TransactionsPage } from './pages/TransactionsPage/TransactionsPage';
 import { BudgetsPage } from './pages/BudgetsPage';
 import { PotsPage } from './pages/PotsPage';
 import { RecurringBillsPage } from './pages/RecurringBillsPage';
