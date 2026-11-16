@@ -26,8 +26,8 @@
   color: var(--color-grey-500);
 }
 
-.recipient,
-.amount {
+.transactions .recipient,
+.transactions .amount {
   font-size: 14px;
   line-height: 150%;
   font-weight: bold;
@@ -51,8 +51,11 @@
   column-gap: 0.75rem;
   row-gap: 0.25rem;
   align-items: center;
-  border-top: 1px solid var(--color-grey-100);
   padding: 1rem 0;
+}
+
+.transaction:not(:first-child) {
+  border-top: 1px solid var(--color-grey-100);
 }
 
 .avatar {
@@ -90,6 +93,10 @@
     grid-template-columns: 2.5rem minmax(0, 3fr) 1fr 1fr 8rem;
     column-gap: 1rem;
     align-items: center;
+  }
+
+  .transaction:first-child {
+    border-top: 1px solid var(--color-grey-100);
   }
 
   .header {

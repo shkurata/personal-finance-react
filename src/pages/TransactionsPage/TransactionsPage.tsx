@@ -1,9 +1,19 @@
+import { TransactionFilters } from '../../features/transactions/components/TransactionFilters/TransactionFilters';
 import { TransactionList } from '../../features/transactions/components/TransactionList/TransactionList';
 import { useTransactions } from '../../features/transactions/hooks/use-transactions';
 import styles from './TransactionsPage.module.css';
 
 export function TransactionsPage() {
   const state = useTransactions();
+
+  const categories =
+    state.status === 'success'
+      ? [
+          ...new Set(
+            state.transactions.map((transaction) => transaction.category),
+          ),
+        ]
+      : [];
 
   return (
     <>
@@ -15,7 +25,10 @@ export function TransactionsPage() {
         </p>
       )}
       {state.status === 'success' && (
-        <TransactionList transactions={state.transactions} />
+        <>
+          <TransactionFilters categories={categories} />
+          <TransactionList transactions={state.transactions} />
+        </>
       )}
     </>
   );
