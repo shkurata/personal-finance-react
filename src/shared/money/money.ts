@@ -1,7 +1,3 @@
-export const isValidEuroInput = (value: string): boolean => {
-  return /^-?\d+(?:\.\d{1,2})?$/.test(value);
-};
-
 export const convertEurosToCents = (euros: number): number => {
   if (!Number.isFinite(euros)) {
     throw new Error(`Amount must be finite: ${euros}`);

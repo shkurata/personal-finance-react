@@ -7,6 +7,7 @@ export type ResponsiveSelectProps = {
   icon: string;
   width: CSSProperties['width'];
   onChange: (value: string) => void;
+  value: string;
   children: ReactNode;
 };
 
@@ -16,6 +17,7 @@ export function ResponsiveSelect({
   icon,
   width,
   onChange,
+  value,
   children,
 }: ResponsiveSelectProps): ReactNode {
   return (
@@ -32,6 +34,7 @@ export function ResponsiveSelect({
         <select
           id={id}
           className={styles.select}
+          value={value}
           onChange={(event) => onChange(event.target.value)}
         >
           {children}
