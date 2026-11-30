@@ -1,0 +1,32 @@
+.search {
+  background-color: var(--color-white);
+  background-image: url('/assets/images/icon-search.svg');
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-beige-500);
+  flex: 0 1 20rem;
+  min-width: 0;
+  overflow: hidden;
+  padding-right: 2rem;
+  padding: 0.5rem 1rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.select-filters {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.filters {
+  align-items: center;
+  display: flex;
+  font-size: 14px;
+  gap: 1rem;
+  justify-content: space-between;
+  line-height: 150%;
+  padding: 1rem;
+}

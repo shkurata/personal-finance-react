@@ -25,46 +25,14 @@ const transactions = [
   },
 ];
 
-const { useTransactions } = vi.hoisted(() => ({
-  useTransactions: vi.fn(),
-}));
-
-vi.mock(import('../../hooks/use-transactions'), () => ({
-  useTransactions,
-}));
-
 afterEach(() => {
-  useTransactions.mockReset();
   vi.restoreAllMocks();
   vi.unstubAllEnvs();
 });
 
 describe('TransactionList component', () => {
-  it('should show "Loading transactions" while read is pending', () => {
-    useTransactions.mockReturnValue({ status: 'loading' });
-    render(<TransactionList />);
-
-    expect(screen.getByText('Loading transactions')).toBeInTheDocument();
-  });
-
-  it('should show an error when the read fails', () => {
-    useTransactions.mockReturnValue({
-      status: 'error',
-      error: new Error('Read transactions failed'),
-    });
-    render(<TransactionList />);
-
-    expect(
-      screen.getByText('Could not load transactions: Read transactions failed'),
-    ).toBeInTheDocument();
-  });
-
   it('should show "No transactions to show" when result is empty', () => {
-    useTransactions.mockReturnValue({
-      status: 'success',
-      transactions: [],
-    });
-    render(<TransactionList />);
+    render(<TransactionList transactions={[]} />);
 
     expect(screen.getByText('No transactions to show')).toBeInTheDocument();
   });
@@ -72,11 +40,7 @@ describe('TransactionList component', () => {
   it('renders transactions correctly on success', () => {
     vi.spyOn(navigator, 'language', 'get').mockReturnValue('en-US');
     vi.stubEnv('TZ', 'Asia/Tokyo');
-    useTransactions.mockReturnValue({
-      status: 'success',
-      transactions,
-    });
-    render(<TransactionList />);
+    render(<TransactionList transactions={transactions} />);
 
     const items = screen.getAllByRole('listitem');
 
