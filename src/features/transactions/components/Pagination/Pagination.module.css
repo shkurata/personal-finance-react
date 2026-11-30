@@ -7,10 +7,12 @@
 .pages {
   display: flex;
   gap: 0.5rem;
+  min-inline-size: 0;
 }
 
 .page-button,
-.direction-button {
+.direction-button,
+.ellipsis {
   height: 2.5rem;
   border: 1px solid var(--color-beige-500);
   border-radius: 0.5rem;
@@ -21,8 +23,16 @@
     sans-serif;
 }
 
-.page-button {
+.page-button,
+.ellipsis {
   width: 2.5rem;
+  min-inline-size: 0;
+  padding-inline: 0;
+}
+
+.ellipsis {
+  display: grid;
+  place-items: center;
 }
 
 .page-button[aria-current='page'] {
@@ -36,10 +46,10 @@
   align-items: center;
   justify-content: center;
   gap: 1rem;
-  padding-inline: 1rem;
+  flex: 0 0 3rem;
 }
 
-.page-button:hover,
+.page-button:not([aria-current]):hover,
 .direction-button:not(:disabled):hover {
   background: var(--color-beige-500);
   border-color: var(--color-beige-500);
@@ -64,4 +74,23 @@
 .direction-button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+.direction-label {
+  display: none;
+}
+
+@media (min-width: 48rem) {
+  .pages {
+    margin-inline: 0.5rem;
+  }
+
+  .direction-button {
+    flex: initial;
+    padding-inline: 1rem;
+  }
+
+  .direction-label {
+    display: inline;
+  }
 }
