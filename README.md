@@ -1,11 +1,13 @@
 # Personal Finance App
 
-A React and TypeScript implementation of the Frontend Mentor
-Personal Finance App challenge, built for senior React interview preparation.
+A responsive personal finance web application for tracking transactions,
+managing budgets and savings pots, and monitoring recurring bills.
 
 ## Stack
 
 - React, TypeScript and Vite
+- React Router and CSS Modules
+- Dexie and IndexedDB for local persistence
 - ESLint and Prettier
 - Vitest and React Testing Library
 
@@ -45,7 +47,8 @@ Planned pages: Overview, Transactions, Budgets, Pots and Recurring Bills.
 The sample data uses August 2024. Recurring bill calculations use
 19 August 2024 as the reference date.
 
-Database persistence and authentication are outside the initial scope.
+The application uses a local-first data architecture with IndexedDB.
+Backend synchronization and authentication are outside the current scope.
 
 ## Credits
 
